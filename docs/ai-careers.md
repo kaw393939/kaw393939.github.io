@@ -24,7 +24,7 @@ Google’s internship example below combines customer discovery with building a 
 
 ## What the wider job market tells us
 
-**Employment is not the same as hiring.** The U.S. Bureau of Labor Statistics counted about 1.9 million software development, QA, and testing jobs in its 2025 baseline. It projects 10% growth for that group from 2025 to 2035. That is a national forecast for established occupations, not a count of AI jobs or a promise about entry-level hiring. [BLS employment and outlook](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm)
+**Employment is not the same as hiring.** The U.S. Bureau of Labor Statistics counted about 1.9 million software development, QA, and testing jobs in its baseline. It projects 10% growth for that group over the following decade. That is a national forecast for established occupations, not a count of AI jobs or a promise about entry-level hiring. [BLS employment and outlook](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm)
 
 **One posting, one hiring signal.** An [OpenAI financial-services deployment role in New York](https://openai.com/careers/forward-deployed-engineer-%28fde%29-financial-services-nyc-new-york-city/) asks for five or more years of relevant experience and emphasizes making customer systems reliable and auditable. [Vuon’s careers page](https://vuon.ai/careers) invites people to share what they’ve built, but doesn’t list a specific role. Useful lead, not a confirmed vacancy. Neither example changes the 50-posting sample below.
 
