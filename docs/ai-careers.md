@@ -22,7 +22,7 @@ Google’s internship example below combines customer discovery with building a 
 - **If you like investigating failures**, look for evaluation, observability, and testing. Show a test that caught a plausible wrong answer and explain how you knew it was wrong.
 - **If you’re applying as a student**, check graduation windows, work location, travel, and deadlines before you spend hours on an application.
 
-## Job-market update: December 2026
+## What the wider job market tells us
 
 **Employment is not the same as hiring.** The U.S. Bureau of Labor Statistics counted about 1.9 million software development, QA, and testing jobs in its 2025 baseline. It projects 10% growth for that group from 2025 to 2035. That is a national forecast for established occupations, not a count of AI jobs or a promise about entry-level hiring. [BLS employment and outlook](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm)
 
