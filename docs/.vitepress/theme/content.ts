@@ -4,6 +4,7 @@ export const navItems = [
   { id: 'research', label: 'Research', href: '/research' },
   { id: 'projects', label: 'Projects', href: '/#projects' },
   { id: 'ai-careers', label: 'AI Careers', href: '/ai-careers' },
+  { id: 'ai-programs', label: 'AI Programs', href: '/ai-programs' },
   { id: 'about', label: 'About', href: '/about' }
 ]
 

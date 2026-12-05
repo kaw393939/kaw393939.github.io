@@ -10,6 +10,8 @@ Pick up two ads for an “AI engineer” and underline the verbs. One employer w
 
 I read employer descriptions across five role families to help students decide what to practice. The 50-posting sample covers professional roles. Three separate internship examples show where a student might start. These examples describe the work employers requested. Visit the employer’s careers page to check availability, pay and eligibility before applying.
 
+**Looking for your first role?** [Start with the internship and entry-level gateway](/internships-entry-level) for the Career Atlas opportunity explorer, its dated source ledger and official NJIT career resources. [Compare AI credits and research-access programs](/ai-programs) if you need tools for a learning or research project.
+
 [Explore roles](#roles-to-understand) · [Study internships](#internships-start-here) · [Prepare for AI interviews](#how-employers-interview-with-ai) · [Compare 50 postings](#skills-report-50-real-posting-descriptions) · [Plan your skills](#what-should-you-learn) · [Build a portfolio project](#turn-research-into-a-plan)
 
 ## From a posting to a portfolio project

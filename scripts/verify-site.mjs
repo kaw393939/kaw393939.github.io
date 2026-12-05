@@ -658,7 +658,7 @@ check('Career skills report has 50 distinct sourced descriptions and honest limi
   assert.ok(!mainContent(careers).includes('/' + legacyResource), 'Readers should use the stable resource URL')
 })
 
-function publicDateFinding(html) {
+function publicDateFinding(html, allowEvidenceDates = false) {
   // Strip non-visible program data before inspecting reader-facing copy and accessible labels.
   const head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1] || ''
   const body = (html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i)?.[1] || '')
@@ -666,7 +666,10 @@ function publicDateFinding(html) {
   const clean = value => value.replace(/&(?:amp|quot|#39|apos|nbsp|#160|#xA0);/gi,
     entity => ({ '&amp;': '&', '&quot;': '"', '&#39;': "'", '&apos;': "'", '&nbsp;': ' ', '&#160;': ' ', '&#xa0;': ' ' })[entity.toLowerCase()])
     .replace(/[\s\u200b]+/g, ' ').trim()
-  const fields = [body.replace(/<[^>]*>/g, ' '), head.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '']
+  const fields = [head.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '']
+  // These two maintained resource pages need visible check dates and deadlines.
+  // Their titles, accessible labels, metadata and structured data still follow the editorial rule.
+  if (!allowEvidenceDates) fields.push(body.replace(/<[^>]*>/g, ' '))
   for (const match of body.matchAll(/<[a-z][^>]*>/gi)) {
     for (const attr of match[0].matchAll(/\s(?:alt|title|aria-label|placeholder|datetime)="([^"]*)"/gi)) fields.push(attr[1])
   }
@@ -711,13 +714,21 @@ function publicDateFinding(html) {
   }
 }
 
-check('Public copy, accessible labels and sharing previews omit calendar dates', () => {
+check('Editorial copy and sharing previews omit dates; resource evidence keeps its review dates', () => {
   const problems = []
+  const datedResources = new Set(['ai-programs.html', 'internships-entry-level.html'])
   for (const file of readdirSync(dist, { recursive: true }).filter(file => file.endsWith('.html'))) {
-    const problem = publicDateFinding(read(file))
+    const problem = publicDateFinding(read(file), datedResources.has(file))
     if (problem) problems.push(file + ': ' + problem)
   }
   assert.deepEqual(problems, [])
+  const programs = mainContent(read('ai-programs.html'))
+  const gateway = mainContent(read('internships-entry-level.html'))
+  assert.match(programs, /Last checked December 5, 2026/)
+  assert.match(gateway, /November 5, 2026/)
+  assert.match(gateway, /December 5, 2026/)
+  requireLink(gateway, 'https://kaw393939.github.io/ai-career-research/jobs/')
+  requireLink(gateway, 'https://kaw393939.github.io/ai-career-research/jobs/sources.html')
 })
 
 console.log(`\n${checks.length} static checks passed. Browser and real-device checks remain separate.`)

@@ -32,6 +32,8 @@ The systems series follows the problem from source documents through retrieval, 
 
 An assistant that can use tools can turn a misunderstanding into a real change. I want to know which actions a person should review, what evidence the assistant should preserve, and how to correct a mistake. [Life Tracker](/life-tracker) describes how I record and check actions in a small personal workflow. [Ordo](https://github.com/kaw393939/ordo) documents a broader system for human-directed AI work.
 
+I’m developing an enterprise AI safety and governance curriculum and research initiative around these questions. A proposed testbed would use synthetic organizational records to compare evaluation, permissions, evidence and human review. The [AI programs and research-access guide](/ai-programs) describes the scope and links to provider opportunities; it makes no claim of funding, completed experiments or institutional approval.
+
 An earlier project proposal, EverydayAI Newark, asked how people outside the university could practice these skills on real projects. [My background and community work](/about)
 
 ## Research collaborations

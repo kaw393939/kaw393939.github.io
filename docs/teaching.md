@@ -42,6 +42,8 @@ The download includes a worked example, a student handout, and the coach’s ins
 
 The follow-up I care about is what happens on a fresh task, after the coach stops prompting. I describe the comparison I’d like to study in my [research agenda](/research). The [AI career field guide](/ai-careers) connects classroom practice to responsibilities employers assign to engineers.
 
+Students can use the [internship and entry-level gateway](/internships-entry-level) to find the Career Atlas and official NJIT career support. I’m also developing an enterprise AI safety and governance curriculum and research initiative. The [AI programs page](/ai-programs) explains that proposed work and distinguishes faculty research support from student learning benefits.
+
 If you want to try a Studio in another course, send me the task and the decision you want the learner to own. I’d like to hear what they choose when you hand them the keyboard. [Contact me through NJIT](https://people.njit.edu/profile/kwilliam)
 
 I also publish two tools for colleagues building their own materials. The Educational Design System provides reusable layouts for course sites. Everyday AI CLI is an alpha command-line toolkit for repeatable AI tasks. [Explore the Educational Design System](https://kaw393939.github.io/educational-design-system/) · [See Everyday AI CLI](https://github.com/kaw393939/everyday-ai-cli)

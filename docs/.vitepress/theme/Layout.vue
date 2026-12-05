@@ -15,6 +15,12 @@ const profiles = [
 const { frontmatter, page } = useData()
 const isHome = computed(() => frontmatter.value.layout === 'home')
 const section = computed(() => page.value.relativePath.split('/')[0].replace(/\.md$/, ''))
+const resourceLinks = [
+  { id: 'ai-careers', title: 'AI Careers field guide', href: '/ai-careers' },
+  { id: 'internships-entry-level', title: 'Internships & first roles', href: '/internships-entry-level' },
+  { id: 'ai-programs', title: 'AI programs & access', href: '/ai-programs' }
+]
+const isResourcePage = computed(() => resourceLinks.some(link => link.id === section.value))
 const breadcrumbs = computed(() => {
   const path = page.value.relativePath
   if (path.startsWith('teaching/')) return [{ href: '/teaching', title: 'Teaching' }]
@@ -65,6 +71,7 @@ function observeSections() {
 function currentItem(item: { id: string, href: string }) {
   if (isHome.value && item.href.startsWith('/#') && item.id === currentAnchor.value) return 'location'
   if (!isHome.value && section.value === item.id) return 'page'
+  if (section.value === 'internships-entry-level' && item.id === 'ai-careers') return 'location'
 }
 watch(() => page.value.relativePath, async () => {
   closeMenu()
@@ -187,6 +194,9 @@ onUnmounted(() => {
     </section>
   </main>
   <main v-else id="main" tabindex="-1" class="document-page wrap">
+    <nav v-if="isResourcePage" class="resource-navigation" aria-label="Student and faculty resources">
+      <a v-for="link in resourceLinks" :key="link.id" :href="link.href" :aria-current="section === link.id ? 'page' : undefined">{{ link.title }}</a>
+    </nav>
     <nav v-if="breadcrumbs.length" class="breadcrumb" aria-label="Breadcrumb">
       <template v-for="(crumb, index) in breadcrumbs" :key="crumb.title">
         <span v-if="index" aria-hidden="true">/</span>
