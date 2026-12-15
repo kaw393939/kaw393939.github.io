@@ -36,6 +36,14 @@ I’m developing an enterprise AI safety and governance curriculum and research 
 
 An earlier project proposal, EverydayAI Newark, asked how people outside the university could practice these skills on real projects. [My background and community work](/about)
 
+## AI research notes: December 2026
+
+- **Learning.** A [K–12 working paper on teacher-facing AI](https://doi.org/10.3386/w36146) estimates achievement gains after district adoption. A separate [randomized university trial of a student-facing tutor](https://docs.iza.org/dp18989.pdf) reports less participation and lower grades in its within-course comparison. These are different interventions. Neither tells us whether a student can carry what they learned into a new problem without help.
+- **Mathematics and engineering.** A [peer-reviewed study of formal proof search](https://doi.org/10.1126/science.aej2213) reports that an AI system using Lean resolved nine of 353 selected open Erdős problems. A proof checker verifies the statement it was given. Choosing the right statement is a separate step, just as choosing the right behavior to test is separate from passing a software test.
+- **Work and agency.** A [randomized study of a simulated business task](https://doi.org/10.3386/w34851) found that AI narrowed a performance gap between education groups. Some gains persisted in the immediate follow-up without AI, but a sizable gap returned. That is evidence about the task, not about long-term skill or job outcomes.
+
+These studies suggest a useful way to test AI-assisted work: measure the output, what a person can do later without the tool, and what it takes for someone else to verify the result.
+
 ## Research collaborations
 
 I’d welcome a colleague who wants to compare two versions of an AI-assisted assignment or study how reviewers trace a disputed claim. What is one decision we could observe, and what evidence would change our interpretation? [Contact me at NJIT about a study](https://people.njit.edu/profile/kwilliam)
