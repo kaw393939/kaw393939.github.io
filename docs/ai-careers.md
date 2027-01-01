@@ -26,11 +26,28 @@ Google’s internship example below combines customer discovery with building a 
 
 ## What the wider job market tells us
 
-**Employment is not the same as hiring.** The U.S. Bureau of Labor Statistics counted about 1.9 million software development, QA, and testing jobs in its baseline. It projects 10% growth for that group over the following decade. That is a national forecast for established occupations, not a count of AI jobs or a promise about entry-level hiring. [BLS employment and outlook](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm)
+**Employment is not the same as hiring.** The U.S. Bureau of Labor Statistics counted about 1.9 million software development, QA, and testing jobs in 2025. It projects 10% growth for that group from 2025 to 2035. That is a national forecast for established occupations, not a count of AI jobs or a promise about entry-level hiring. [BLS employment and outlook](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm)
 
-**One posting, one hiring signal.** An [OpenAI financial-services deployment role in New York](https://openai.com/careers/forward-deployed-engineer-%28fde%29-financial-services-nyc-new-york-city/) asks for five or more years of relevant experience and emphasizes making customer systems reliable and auditable. [Vuon’s careers page](https://vuon.ai/careers) invites people to share what they’ve built, but doesn’t list a specific role. Useful lead, not a confirmed vacancy. Neither example changes the 50-posting sample below.
+**December 2026: one posting, one hiring signal.** An [OpenAI financial-services deployment role in New York](https://openai.com/careers/forward-deployed-engineer-%28fde%29-financial-services-nyc-new-york-city/) asks for five or more years of relevant experience and emphasizes making customer systems reliable and auditable. [Vuon’s careers page](https://vuon.ai/careers) invites people to share what they’ve built, but doesn’t list a specific role. Useful lead, not a confirmed vacancy. Neither example changes the 50-posting sample below.
 
 **Try this:** Write a test for a business rule. If two fictional sales total $150 and a customer gets a $20 refund, net revenue should be $130. A query can run without errors and still return the wrong number. Show how your test catches that.
+
+
+### January 2027 update: the first job is changing
+
+**Hiring is not the same as employment or job advertisements.** In [LinkedIn's November 2026 labor-market report](https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A81f9d6ec-0f61-4559-bfca-1e9e05e2d374/original/as/AI%20Labour%20Market%20Update%20-%20November%202026%201.pdf), U.S. hiring rates for AI engineers in July–September rose 71% from a year earlier (65% for entry-level roles). Meanwhile, entry-level full-stack and data scientist hiring fell 26% each. For occupations where AI complements human work, the overall hiring rate fell 1.1%, compared with 5.2% among entry-level hires. The report uses members' new-job profile updates: these are not national vacancy counts, and the changes do not establish that AI caused the losses. [The year-end review](https://pulse.linkedin.com/research-and-trends/articles/look-back-at-2026) also notes growing demand for AI literacy in nonengineering jobs.
+
+**Exposure is not replacement.** [Census research](https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html) found that 18% of surveyed firms used AI in business functions during November 2025–January 2026 (32% when weighted by employment). Marketing, strategy and IT were common uses. [BLS's occupational exposure framework](https://www.bls.gov/emp/publications/ai-exposure-categories.htm) compares possible and observed task-level AI exposure; it is not a forecast of job losses. These measures complement the BLS 2025–2035 employment projections above.
+
+Three employer examples, checked January 1, 2027:
+
+- [iManage · Applied AI Engineer (2026 or 2027 grad)](https://job-boards.greenhouse.io/imanage/jobs/4551677009): Chicago, $100,000–$130,000. Zero to two years of experience, including substantial projects or internships; document AI, Python, evaluation, cloud deployment and maintenance. Check graduation and work authorization requirements.
+- [ŌURA · Staff AI Engineer, Developer Productivity](https://job-boards.greenhouse.io/oura/jobs/4463513009): experienced U.S.-remote role (location restrictions apply). Eight or more years of production experience; design agent workflows across development, testing and release, alongside permissions and measurement.
+- [Indicium AI · AI Enablement Leader](https://job-boards.greenhouse.io/indiciumai/jobs/4955405101): experienced NYC-hybrid role. Lead enterprise adoption, configure controls, train users and measure outcomes; technical background and rollout experience required.
+
+These are dated illustrations with application forms visible at review, not a new sample or a guarantee of availability. They do not change the 50-posting counts below.
+
+**Try this:** Build a document assistant with a source-change test and an access-denied case. Show an expected result, a failure, a fix and a retest. Have someone else try it. The evidence of what you checked and why matters more than the title you give the project.
 
 ## Internship examples {#internships-start-here}
 
